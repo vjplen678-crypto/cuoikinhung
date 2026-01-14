@@ -1,0 +1,6 @@
+15:44:53 **** Incremental Build of configuration Debug for project cuoikinhung2_system ****
+make all 
+Skipping SD card image generation. Reason: "The system project only has applications for microblaze processors."
+
+15:44:53 Build Finished (took 112ms)
+

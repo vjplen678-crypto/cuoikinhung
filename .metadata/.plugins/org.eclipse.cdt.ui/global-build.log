@@ -1,0 +1,8 @@
+Nothing to build in platform 'design_1_wrapper'
+
+15:44:53 **** Incremental Build of configuration Debug for project cuoikinhung2 ****
+make all 
+make: Nothing to be done for 'all'.
+15:44:53 **** Incremental Build of configuration Debug for project cuoikinhung2_system ****
+make all 
+Skipping SD card image generation. Reason: "The system project only has applications for microblaze processors."
